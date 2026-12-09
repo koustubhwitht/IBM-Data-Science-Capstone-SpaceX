@@ -1,20 +1,23 @@
-# IBM-Data-Science-Capstone-SpaceX
-Predicting SpaceX Falcon 9 first-stage landing success
-# SpaceX Falcon 9 Landing Prediction
-Author: Kaustubh Anil Redij
+# SpaceX Falcon 9 First-Stage Landing Prediction
+**Author:** Kaustubh Anil Redij
 
-## Overview
-Predicts whether the Falcon 9 first stage will land successfully.
+IBM Data Science Capstone: predicts whether a Falcon 9 first stage lands successfully.
 
 ## Contents
-- 01-data-collection-api.ipynb
-- 02-web-scraping.ipynb
-- 03-data-wrangling.ipynb
-- 04-eda-sql.ipynb
-- 05-eda-visualization.ipynb
-- 06-folium-map.ipynb
-- spacex_dash_app.py
-- 07-machine-learning-prediction.ipynb
+| File | Purpose |
+|---|---|
+| 01-data-collection-api.ipynb | SpaceX REST API data collection |
+| 02-web-scraping.ipynb | Wikipedia launch table scraping |
+| 03-data-wrangling.ipynb | Cleaning and landing `Class` label |
+| 04-eda-sql.ipynb | EDA with SQL (SQLite) |
+| 05-eda-visualization.ipynb | EDA with Matplotlib / Seaborn |
+| 06-folium-map.ipynb | Interactive launch site map |
+| spacex_dash_app.py | Plotly Dash dashboard (`python spacex_dash_app.py`) |
+| 07-machine-learning-prediction.ipynb | LR, SVM, Decision Tree, KNN with GridSearchCV |
+| Data Science Capstone Project Report.pdf | Final presentation |
+
+## Run
+`pip install -r requirements.txt`, then run notebooks in order.
 
 ## Key results
-- Best model: [name], accuracy [XX%]
+- Best model: [name], test accuracy [XX%]

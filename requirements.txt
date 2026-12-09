@@ -1,0 +1,11 @@
+pandas
+numpy
+requests
+beautifulsoup4
+seaborn
+matplotlib
+scikit-learn
+folium
+dash
+plotly
+nbformat
