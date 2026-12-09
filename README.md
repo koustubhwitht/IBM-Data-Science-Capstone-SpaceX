@@ -20,4 +20,4 @@ IBM Data Science Capstone: predicts whether a Falcon 9 first stage lands success
 `pip install -r requirements.txt`, then run notebooks in order.
 
 ## Key results
-- Best model: [name], test accuracy [XX%]
+All four models reached 83.3% test accuracy; Decision Tree had the best cross-validated accuracy (89.1%).
